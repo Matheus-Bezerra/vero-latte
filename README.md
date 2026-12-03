@@ -96,12 +96,3 @@ GitHub). Cada push no `main` gera um deploy de produção; outros branches geram
 - Deploy manual pela CLI: `pnpm dlx vercel` (prévia) e `pnpm dlx vercel --prod`.
 - Em _Settings → Environment Variables_, `NEXT_PUBLIC_SITE_URL` define a URL usada no Open Graph.
   Sem ela, a URL do deploy é usada.
-
-## Pendências
-
-- [x] Links diretos de iFood (Campo Belo e Cidade Jardim) e Rappi (Campo Belo) em `src/data/contacts.ts`.
-- [x] Publicar na Vercel em `verolatte.vercel.app`.
-- [x] Definir `NEXT_PUBLIC_SITE_URL=https://verolatte.vercel.app` na Vercel (produção e prévia).
-- [ ] Remover `robots: noindex` em `src/app/layout.tsx` quando deixar de ser protótipo (`TODO`).
-- [ ] Logo em vetor, se a marca disponibilizar (hoje é PNG; o padrão de picolés já é SVG).
-- [ ] Fotos do Instagram para a galeria de ingredientes (ver `design/assets.md` e `src/data/ingredients.ts`).
