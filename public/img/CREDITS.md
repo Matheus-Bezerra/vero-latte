@@ -9,7 +9,7 @@ máximo 2400 px no lado maior, salva em JPEG com qualidade 85 e remove os metada
 
 | Arquivo | Origem | Página | Descrição |
 |---|---|---|---|
-| `logo.png` | Arquivo enviado por Matheus (extraído do site oficial) | Site oficial | Logotipo, PNG transparente 338×348 |
+| `logo.svg` | Vetorização automática (potrace + svgo) do logotipo em PNG enviado por Matheus (extraído do site oficial), feita por Claude | Site oficial | Logotipo em vetor, cópia aproximada do original. Substituir se a marca fornecer o arquivo oficial. |
 | `hero-palito-goiabada.jpg` | https://static.wixstatic.com/media/d72874_09cff18fc9e14fef94b9a442b3e85365~mv2.jpg | Home | Palitos com cobertura branca e goiabada. Saiu da abertura; hoje é a foto do item "Todos os produtos" na seção Produtos. |
 | `hero-caixa-rosa-panoramica.jpg` | Arquivo enviado por Matheus (imagem própria, 1774×887; PNG original convertido para JPEG q92 em 27/11/2026) | Abertura | Caixa rosa com quatro gelatos embalados e prato com quatro gelatos no palito. Revelada pela rolagem na abertura. |
 | `hero-caixa-rosa-retrato.jpg` | Arquivo enviado por Matheus (imagem própria, 1024×1536, estendida para 1024×2304 com fundo bege em cima e embaixo, para não cortar a largura em celulares compridos; PNG convertido para JPEG q92 em 27/11/2026) | Abertura | Versão retrato (≈9:20) da caixa rosa, usada em celular e tablet em pé. |

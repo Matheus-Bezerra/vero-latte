@@ -1,5 +1,5 @@
 // Imports estáticos de public/img/. Origem de cada arquivo em public/img/CREDITS.md.
-export { default as logo } from "../../public/img/logo.png";
+export { default as logo } from "../../public/img/logo.svg";
 export { default as todosImg } from "../../public/img/hero-palito-goiabada.jpg";
 export { default as palitoImg } from "../../public/img/produto-palito-brigadeiro.jpg";
 export { default as bombomImg } from "../../public/img/produto-bombom.jpg";
