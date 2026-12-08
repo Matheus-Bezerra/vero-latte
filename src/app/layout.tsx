@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     description: site.description,
     locale: site.locale,
     type: "website",
-    images: [{ url: "/img/logo.png", width: 338, height: 348, alt: site.logoAlt }],
+    images: [{ url: "/img/og-vero-latte.png", width: 1200, height: 630, alt: site.logoAlt }],
   },
 };
 
