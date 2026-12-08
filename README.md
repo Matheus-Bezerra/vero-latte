@@ -2,9 +2,9 @@
 
 # Vero Latte Gelato · redesign conceitual
 
-<!-- TODO: trocar pela demonstração em vídeo/GIF (docs/media/demo.gif) quando estiver gravada. -->
+![Demonstração do site: abertura da caixa, produtos, manifesto, catálogo e versão para celular](docs/media/demo.webp)
 
-![Abertura da home com a caixa rosa aberta](design/screenshots/02-desktop-abertura-revelada.jpg)
+<sub>Vídeo em alta qualidade: [`docs/media/demo.mp4`](docs/media/demo.mp4)</sub>
 
 <br />
 
